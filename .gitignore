@@ -1,0 +1,16 @@
+# Ortam
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Editör / sistem
+.vscode/
+.idea/
+.DS_Store
